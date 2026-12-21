@@ -8,6 +8,12 @@
  */
 (function () {
   var POSTS = [
+    { slug: 'annual-physical-in-orland-park-il',
+      title: 'Use Your Benefits Before They Reset: Scheduling Your Annual Physical',
+      date: 'December 21, 2026',
+      excerpt: 'With deductibles and FSA funds resetting January 1, now\'s a good time to schedule your annual physical, chronic condition follow-up, or women\'s health screening.',
+      image: null, body: null },
+
     { slug: 'diabetes-management-in-evergreen-park-il',
       title: 'Keeping Your Blood Sugar in Check Through the Holidays',
       date: 'November 6, 2026',
